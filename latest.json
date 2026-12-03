@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "build": 1,
+  "version": "1.2.0",
+  "build": 2,
   "minMacOS": "13.0",
-  "date": "2026-11-22",
-  "notes": "- Pierścień niewidki ukrywa też zbroję i przedmioty w rękach; kilof-rudoszukacz pokazuje rudy (obrysy przez ściany) i prowadzi do nich liniami; „Hydroklatka” to teraz „Wiadro ratunku”.\n- Naprawiona paczka tekstur (czarno-fioletowe kwadraty, gubienie kostiumów), karta statusu paczki i „Wyślij ponownie graczom”.\n- Pety w nowym wyglądzie, estetyczny tryb zastępczy dla graczy bez paczki, 16 nowych kostiumów; poprawione ładowanie po teleporcie i śmierci; /pet działa dla zwykłych graczy.\n- Komendy na przyciskach: aktywacja prawym kliknięciem, bez niebieskiego podświetlenia, działają też na spawnie z ochroną.\n- Studio tekstur i modeli: nowy wygląd i skróty.\n- Stabilniejsza nawigacja w zakładkach; naprawiony błąd pętli w skryptach /home, /warp, /rtp i innych przy pustej liście.",
-  "downloadURL": "https://github.com/evilesp/craftpanel-releases/releases/download/v1.1.1/CraftPanel-1.1.1.zip",
-  "sha256": "64310da6cdc184ad7ca56617c7a52708f25e6003f2179d52a00b159ed59e33e4",
-  "size": 21277064
+  "date": "2026-12-03",
+  "notes": "- Nowy wygląd w stylu Minecrafta (domyślny): pikselowe ramki i przyciski jak w GUI gry, tekstury bloków, pikselowa czcionka nagłówków, logo z blokiem trawy, panorama na Przeglądzie, płynne animacje, cząsteczki i efekty. Włącza się automatycznie po aktualizacji; stary wygląd można przywrócić w Ustawienia → Wygląd.\n- Lobby generowane jednym kliknięciem (3 motywy): wyspa z fontanną, ścieżkami, drzewami i portalami do Anarchii, Eventów i Survivalu, kompas nawigacji, ochrona lobby.\n- Świat anarchii i komendy `/anarchia`, `/eventy`.\n- Katalog map pobieranych bezpośrednio z GitHuba autorów: spawn 2b2t (anarchia), lobby i areny PvP/KOTH/spleef/wyścig na eventy; możliwość dodania własnej mapy z linku GitHub.\n- Eventy na osobnym świecie `eventy` z wygenerowanym hubem (poczekalnia, tablica z odliczaniem) i arenami dla każdego typu eventu; teleport na arenę i powrót z ekwipunkiem; klikalne „[Dołącz]”.\n- Nowe przedmioty eventowe: puchary za miejsca 1–3, klucze do skrzyń (brąz/srebro/złoto), relikty z mocami, zestawy dopasowane do typu eventu (usuwane po grze), fajerwerki zwycięzcy.\n- Instalator DMG w stylu Minecrafta.\n- Prostsze aktualizacje: pobieranie w tle, jeden przycisk „Uruchom ponownie i zaktualizuj”, instalacja przy zamknięciu aplikacji, okno „Co nowego”, przenoszenie aplikacji do folderu Aplikacje.",
+  "downloadURL": "https://github.com/evilesp/craftpanel-releases/releases/download/v1.2.0/CraftPanel-1.2.0.zip",
+  "sha256": "7fc9f276931c4c89c4ca6f5d637f7553e991884892d00c8a6f583f78492cb215",
+  "size": 24999654
 }
